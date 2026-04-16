@@ -1,0 +1,146 @@
+/* V57.0: 最终选择性保留样式 (保留导航栏/登录，放弃表格内部布局) */
+
+/* --- 全局基础样式 --- */
+.root {
+    -fx-font-family: "Microsoft YaHei", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f8f9fa;
+}
+
+/* --- 通用按钮样式 (保留颜色和圆角) --- */
+.button {
+    -fx-padding: 6px 15px;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-text-fill: white;
+    -fx-background-color: #007bff; /* 蓝色背景 */
+    -fx-border-color: #007bff;
+}
+
+.button:hover {
+    -fx-background-color: #0056b3;
+    -fx-border-color: #0056b3;
+}
+
+/* --- 登录界面 LoginView 的样式 (保留) --- */
+.project-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #495057;
+    -fx-padding: 0 0 10px 0;
+}
+
+.login-view {
+    -fx-alignment: center;
+    -fx-spacing: 20px;
+    -fx-background-image: url("/images/login_background.jpg");
+    -fx-background-size: cover;
+}
+
+.login-view .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+}
+
+.login-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0056b3;
+    -fx-padding: 0 0 20px 0;
+}
+
+.login-view .text-field,
+.login-view .password-field {
+    -fx-pref-width: 250px;
+    -fx-max-width: 250px;
+    -fx-padding: 8px;
+    -fx-font-size: 14px;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.login-button-hbox {
+    -fx-alignment: center;
+    -fx-spacing: 15px;
+}
+
+#registerButton {
+    -fx-background-color: #6c757d;
+    -fx-border-color: #6c757d;
+}
+#registerButton:hover {
+    -fx-background-color: #5a6268;
+    -fx-border-color: #545b62;
+}
+
+/* --- 主界面导航栏样式 (保留) --- */
+
+.navigation-panel {
+    -fx-background-color: #e9ecef;
+    -fx-border-width: 0 1px 0 0;
+    -fx-border-color: #ced4da;
+    -fx-pref-width: 180px;
+}
+
+.navigation-panel .label {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #495057;
+    -fx-padding: 0px 0 10px 0;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #343a40;
+    -fx-alignment: center-left;
+    -fx-padding: 8px 15px;
+    -fx-font-size: 14px;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+.nav-button:hover {
+    -fx-background-color: #dee2e6;
+    -fx-text-fill: #0056b3;
+    -fx-border-color: transparent;
+}
+
+.nav-button-admin {
+    -fx-text-fill: #6c757d;
+    -fx-font-style: italic;
+}
+.nav-button-admin:hover {
+    -fx-text-fill: #495057;
+}
+
+/* --- 通知按钮修复 (保留) --- */
+#notificationButton {
+    -fx-background-color: #e9ecef;
+    -fx-border-color: #ced4da;
+    -fx-font-weight: normal;
+}
+#notificationButton:hover {
+    -fx-background-color: #dee2e6;
+    -fx-border-color: #adb5bd;
+}
+
+.notification-button-default {
+    -fx-text-fill: #007bff;
+}
+
+.notification-button-unread {
+    -fx-text-fill: #dc3545;
+    -fx-font-weight: bold;
+}
+
+/* --- V57.0 放弃表格/行高/斑马条纹样式，回归默认 --- */
+/* (以下选择器已被删除)
+.table-view
+.table-view .column-header-background
+.table-row-cell
+.table-row-cell:odd
+*/
